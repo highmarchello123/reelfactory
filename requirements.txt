@@ -1,0 +1,6 @@
+numpy
+piper-tts
+edge-tts
+pillow
+tzdata
+pytest

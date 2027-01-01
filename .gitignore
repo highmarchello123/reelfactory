@@ -1,0 +1,7 @@
+data/
+modelle/
+tools/blender-*/
+.venv/
+__pycache__/
+*.bak
+.env
