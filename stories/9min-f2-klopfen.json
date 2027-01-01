@@ -1,0 +1,169 @@
+{
+  "kind": "fiction",
+  "note": "Gedankenspiel – keine echte Warnung",
+  "style": "drama",
+  "voice_style": "documentary",
+  "claims": [],
+  "sources": [],
+  "hashtags": [
+    "#waswärewenn",
+    "#9minuten",
+    "#gedankenspiel",
+    "#3danimation",
+    "#serie"
+  ],
+  "slug": "9min-f2-klopfen",
+  "topic": "9 Minuten Folge 2 Klopfen an der Bunkertür",
+  "title": "9 Minuten – Folge 2: Das Klopfen",
+  "caption": "Zu zweit zehn Tage. Zu viert fünf. Machst du die Tür auf? AUF oder ZU – schreib es in die Kommentare. (Gedankenspiel)",
+  "description": "Was würdest du tun? Animiertes Gedankenspiel.",
+  "pinned_comment": "AUF oder ZU? Und warum?",
+  "cover_time": 14.0,
+  "scenes": [
+    {
+      "set": "bunker",
+      "shot": "knocking",
+      "mood": "tense",
+      "lines": [
+        "Es klopft. Und du hast Angst."
+      ],
+      "keywords": [
+        "klopft",
+        "Angst"
+      ],
+      "sfx": [
+        [
+          "knock",
+          0.15
+        ]
+      ]
+    },
+    {
+      "set": "bunker",
+      "shot": "count_cans",
+      "mood": "none",
+      "lines": [
+        "Tag zwei im Bunker.",
+        "Für euch beide reicht das Essen zehn Tage."
+      ],
+      "keywords": [
+        "zwei",
+        "zehn"
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          0.0
+        ]
+      ]
+    },
+    {
+      "set": "bunker",
+      "shot": "child",
+      "mood": "none",
+      "lines": [
+        "Mia fragt, wann ihr raus dürft.",
+        "Du lügst: Bald."
+      ],
+      "keywords": [
+        "Mia",
+        "lügst"
+      ],
+      "sfx": []
+    },
+    {
+      "set": "bunker",
+      "shot": "peephole",
+      "mood": "tense",
+      "lines": [
+        "Wieder drei Schläge.",
+        "Durch den Spion: Tom von nebenan.",
+        "Mit seinem kleinen Sohn."
+      ],
+      "keywords": [
+        "Tom",
+        "Sohn"
+      ],
+      "sfx": [
+        [
+          "knock",
+          0.1
+        ],
+        [
+          "heartbeat",
+          2.4
+        ]
+      ]
+    },
+    {
+      "set": "bunker",
+      "shot": "split_cans",
+      "mood": "build",
+      "lines": [
+        "Lässt du sie rein, seid ihr vier.",
+        "Dann reicht alles nur fünf Tage."
+      ],
+      "keywords": [
+        "vier",
+        "fünf"
+      ],
+      "sfx": [
+        [
+          "hit",
+          2.4
+        ]
+      ]
+    },
+    {
+      "set": "bunker",
+      "shot": "latch",
+      "mood": "tense",
+      "lines": [
+        "Deine Hand liegt am Riegel.",
+        "Draussen flüstert Tom: Bitte."
+      ],
+      "keywords": [
+        "Riegel",
+        "Bitte"
+      ],
+      "sfx": [
+        [
+          "heartbeat",
+          0.2
+        ],
+        [
+          "creak",
+          1.3
+        ],
+        [
+          "heartbeat",
+          2.4
+        ]
+      ]
+    },
+    {
+      "set": "studio",
+      "shot": "vote_door",
+      "mood": "tense",
+      "lines": [
+        "Machst du auf?",
+        "Schreib es: auf oder zu?"
+      ],
+      "keywords": [
+        "auf",
+        "zu"
+      ],
+      "sfx": [
+        [
+          "hit",
+          0.05
+        ],
+        [
+          "heartbeat",
+          1.4
+        ]
+      ],
+      "subtitle_margin": 430
+    }
+  ]
+}

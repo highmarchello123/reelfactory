@@ -1,0 +1,264 @@
+{
+  "kind": "fiction",
+  "note": "Gedankenspiel – keine echte Warnung",
+  "style": "drama",
+  "voice_style": "documentary",
+  "claims": [],
+  "sources": [],
+  "hashtags": [
+    "#waswärewenn",
+    "#9minuten",
+    "#gedankenspiel",
+    "#3danimation",
+    "#serie"
+  ],
+  "slug": "9min-f1-alarm",
+  "topic": "9 Minuten Folge 1 Alarm: Bunker oder Auto",
+  "title": "9 Minuten – Folge 1: Der Alarm",
+  "caption": "Du hast neun Minuten. Bunker oder Auto? Schreib es in die Kommentare und folge für Folge 2, die Mehrheit entscheidet. (Gedankenspiel)",
+  "description": "Was würdest du tun? Animiertes Gedankenspiel.",
+  "pinned_comment": "BUNKER oder AUTO? Und warum?",
+  "cover_time": 1.8,
+  "scenes": [
+    {
+      "set": "city",
+      "shot": "teaser",
+      "mood": "tense",
+      "lines": [
+        "Wähl falsch, und ihr seht den Morgen nicht."
+      ],
+      "keywords": [
+        "falsch",
+        "nicht"
+      ],
+      "sfx": [
+        [
+          "hit",
+          0.0
+        ],
+        [
+          "boom",
+          0.9
+        ]
+      ]
+    },
+    {
+      "set": "city",
+      "shot": "evening",
+      "mood": "none",
+      "lines": [
+        "Neun Minuten vorher.",
+        "Du trinkst Kaffee auf dem Balkon.",
+        "Alles ist ganz normal."
+      ],
+      "keywords": [
+        "Neun",
+        "Kaffee",
+        "normal"
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          0.0
+        ]
+      ]
+    },
+    {
+      "set": "city",
+      "shot": "alarm",
+      "mood": "tense",
+      "lines": [
+        "Dann schreit dein Handy.",
+        "Raketenalarm. Keine Übung."
+      ],
+      "keywords": [
+        "schreit",
+        "Raketenalarm"
+      ],
+      "sfx": [
+        [
+          "alert",
+          0.0
+        ],
+        [
+          "siren",
+          1.4
+        ]
+      ]
+    },
+    {
+      "set": "room",
+      "shot": "news",
+      "mood": "tense",
+      "lines": [
+        "Im Fernseher bricht das Programm ab.",
+        "Sofort Schutz suchen."
+      ],
+      "keywords": [
+        "bricht",
+        "Sofort"
+      ],
+      "sfx": [
+        [
+          "alert",
+          0.2
+        ],
+        [
+          "heartbeat",
+          2.6
+        ]
+      ]
+    },
+    {
+      "set": "city",
+      "shot": "mia",
+      "mood": "tense",
+      "lines": [
+        "Deine Tochter Mia schaut dich an.",
+        "Was ist das für ein Ton?"
+      ],
+      "keywords": [
+        "Mia",
+        "Ton"
+      ],
+      "sfx": [
+        [
+          "siren",
+          0.4
+        ],
+        [
+          "heartbeat",
+          2.0
+        ]
+      ],
+      "subtitle_margin": 430
+    },
+    {
+      "set": "room",
+      "shot": "packing",
+      "mood": "build",
+      "lines": [
+        "Du packst, was du greifen kannst.",
+        "Wasser. Taschenlampe.",
+        "Und ihren Bären."
+      ],
+      "keywords": [
+        "packst",
+        "Wasser",
+        "Bären"
+      ],
+      "sfx": [
+        [
+          "whoosh",
+          1.0
+        ],
+        [
+          "thud",
+          2.9
+        ],
+        [
+          "pop",
+          4.2
+        ]
+      ]
+    },
+    {
+      "set": "city",
+      "shot": "street",
+      "mood": "tense",
+      "lines": [
+        "Draussen rennen alle.",
+        "Die Strassen sind schon voll."
+      ],
+      "keywords": [
+        "rennen",
+        "voll"
+      ],
+      "sfx": [
+        [
+          "siren",
+          0.0
+        ],
+        [
+          "whoosh",
+          0.1
+        ]
+      ]
+    },
+    {
+      "set": "city",
+      "shot": "choice",
+      "mood": "build",
+      "lines": [
+        "Im Keller: ein alter Bunker. Hält er noch?",
+        "Vor dem Haus: dein Auto. Kommst du durch?",
+        "Dir bleiben sechs Minuten."
+      ],
+      "keywords": [
+        "Bunker",
+        "Auto",
+        "sechs"
+      ],
+      "sfx": [
+        [
+          "ding",
+          0.2
+        ],
+        [
+          "heartbeat",
+          5.0
+        ]
+      ]
+    },
+    {
+      "set": "studio",
+      "shot": "vote",
+      "mood": "tense",
+      "lines": [
+        "Schreib es in die Kommentare.",
+        "Bunker oder Auto."
+      ],
+      "keywords": [
+        "Kommentare",
+        "Bunker",
+        "Auto"
+      ],
+      "sfx": [
+        [
+          "hit",
+          0.05
+        ],
+        [
+          "heartbeat",
+          1.5
+        ]
+      ],
+      "subtitle_margin": 430
+    },
+    {
+      "set": "studio",
+      "shot": "follow",
+      "mood": "ending",
+      "lines": [
+        "Folg mir, sonst verpasst du Folge zwei.",
+        "Und, was wählst du?"
+      ],
+      "keywords": [
+        "Folg",
+        "zwei",
+        "du"
+      ],
+      "sfx": [
+        [
+          "pop",
+          1.25
+        ],
+        [
+          "ding",
+          1.3
+        ]
+      ],
+      "subtitle_margin": 430
+    }
+  ]
+}

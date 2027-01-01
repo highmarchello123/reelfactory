@@ -1,0 +1,200 @@
+{
+    "kind":  "fiction",
+    "note":  "Gedankenspiel – keine echte Warnung",
+    "style":  "drama",
+    "voice_style":  "documentary",
+    "claims":  [
+
+               ],
+    "sources":  [
+
+                ],
+    "hashtags":  [
+                     "#waswärewenn",
+                     "#9minuten",
+                     "#gedankenspiel",
+                     "#3danimation",
+                     "#serie"
+                 ],
+    "slug":  "9min-f3-vier",
+    "topic":  "9 Minuten Folge 3 Vier im Bunker",
+    "title":  "9 Minuten – Folge 3: Vier im Bunker",
+    "caption":  "Du hast genau eine Tablette. Gibst du sie Ben? JA oder NEIN – schreib es in die Kommentare. (Gedankenspiel)",
+    "description":  "Was würdest du tun? Animiertes Gedankenspiel.",
+    "pinned_comment":  "JA oder NEIN? Und warum?",
+    "cover_time":  1.5,
+    "cast":  {
+                 "Mia":  {
+                             "voice_provider":  "edge",
+                             "edge_voice":  "de-DE-TanjaNeural",
+                             "edge_pitch":  "+45Hz"
+                         },
+                 "Ben":  {
+                             "voice_provider":  "edge",
+                             "edge_voice":  "de-AT-IngridNeural",
+                             "edge_pitch":  "+40Hz"
+                         },
+                 "Tom":  {
+                             "voice_provider":  "edge",
+                             "edge_voice":  "de-DE-ChristophNeural",
+                             "edge_pitch":  "-6Hz"
+                         }
+             },
+    "scenes":  [
+                   {
+                       "set":  "bunker",
+                       "shot":  "door_open",
+                       "mood":  "tense",
+                       "lines":  [
+                                     "Du machst auf. Und jetzt seid ihr vier."
+                                 ],
+                       "keywords":  [
+                                        "auf",
+                                        "vier"
+                                    ],
+                       "sfx":  [
+                                   [
+                                       "creak",
+                                       0.2
+                                   ]
+                               ]
+                   },
+                   {
+                       "set":  "bunker",
+                       "shot":  "enter",
+                       "mood":  "none",
+                       "lines":  [
+                                     "Tom bringt nichts mit. Nur seinen Sohn."
+                                 ],
+                       "keywords":  [
+                                        "nichts",
+                                        "Sohn"
+                                    ],
+                       "sfx":  [
+                                   [
+                                       "thud",
+                                       1.15
+                                   ]
+                               ]
+                   },
+                   {
+                       "set":  "bunker",
+                       "shot":  "split_cans",
+                       "mood":  "build",
+                       "lines":  [
+                                     "Das Essen reicht jetzt nur noch fünf Tage."
+                                 ],
+                       "keywords":  [
+                                        "fünf"
+                                    ],
+                       "sfx":  [
+                                   [
+                                       "hit",
+                                       1.2
+                                   ]
+                               ]
+                   },
+                   {
+                       "set":  "bunker",
+                       "shot":  "kids",
+                       "mood":  "none",
+                       "lines":  [
+                                     "Hast du auch Hunger?",
+                                     "Du kannst meine Hälfte haben."
+                                 ],
+                       "keywords":  [
+                                        "Hunger",
+                                        "Hälfte"
+                                    ],
+                       "sfx":  [
+
+                               ],
+                       "voices":  [
+                                      "Ben",
+                                      "Mia"
+                                  ]
+                   },
+                   {
+                       "set":  "bunker",
+                       "shot":  "thief",
+                       "mood":  "tense",
+                       "lines":  [
+                                     "Mama, der Mann nimmt unser Essen."
+                                 ],
+                       "keywords":  [
+                                        "Essen"
+                                    ],
+                       "sfx":  [
+                                   [
+                                       "heartbeat",
+                                       0.2
+                                   ]
+                               ],
+                       "voices":  [
+                                      "Mia"
+                                  ]
+                   },
+                   {
+                       "set":  "bunker",
+                       "shot":  "caught",
+                       "mood":  "tense",
+                       "lines":  [
+                                     "Es ist nicht für mich. Ben hat Fieber."
+                                 ],
+                       "keywords":  [
+                                        "Fieber"
+                                    ],
+                       "sfx":  [
+                                   [
+                                       "hit",
+                                       0.25
+                                   ]
+                               ],
+                       "voices":  [
+                                      "Tom"
+                                  ]
+                   },
+                   {
+                       "set":  "bunker",
+                       "shot":  "fever",
+                       "mood":  "tense",
+                       "lines":  [
+                                     "Du hast genau eine Tablette. Für Mia."
+                                 ],
+                       "keywords":  [
+                                        "eine",
+                                        "Mia"
+                                    ],
+                       "sfx":  [
+                                   [
+                                       "heartbeat",
+                                       0.3
+                                   ]
+                               ]
+                   },
+                   {
+                       "set":  "studio",
+                       "shot":  "vote_pill",
+                       "mood":  "tense",
+                       "lines":  [
+                                     "Gibst du sie Ben?",
+                                     "Ja oder Nein? Schreib es in die Kommentare."
+                                 ],
+                       "keywords":  [
+                                        "Ben",
+                                        "Nein"
+                                    ],
+                       "sfx":  [
+                                   [
+                                       "hit",
+                                       0.05
+                                   ],
+                                   [
+                                       "heartbeat",
+                                       1.4
+                                   ]
+                               ],
+                       "subtitle_margin":  430
+                   }
+               ]
+}

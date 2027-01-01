@@ -1,0 +1,24 @@
+{
+  "slug": "regentonne-uboot",
+  "topic": "Wie aus einer gewöhnlichen Regentonne ein U-Boot wird",
+  "title": "Die Regentonne, die tauchen wollte",
+  "kind": "fiction",
+  "style": "comedy",
+  "voice_style": "storyteller",
+  "claims": [],
+  "sources": [],
+  "caption": "Sie wollte nur einmal tauchen. Ein Detail hatte niemand auf dem Schirm. (Erfundene Geschichte) Was würdest du als Nächstes umbauen?",
+  "description": "Eine Regentonne wird zum U-Boot. Erfundene 3D-Animation.",
+  "hashtags": ["#3danimation", "#erfindung", "#uboot", "#garten", "#blender3d"],
+  "pinned_comment": "Welcher Gegenstand bei dir zu Hause sollte als Nächstes umgebaut werden?",
+  "cover_time": 14.0,
+  "scenes": [
+    {"set": "garden", "shot": "hook", "subtitle_margin": 1500, "mood": "mischief", "lines": ["Diese Regentonne", "will unbedingt tauchen."], "keywords": ["Regentonne", "tauchen"], "sfx": [["whoosh", 0.0], ["boing", 0.9]], "camera": "Schneller Anflug auf die Tonne", "transition": "harter Schnitt"},
+    {"set": "garden", "shot": "bored", "subtitle_margin": 1500, "mood": "mischief", "lines": ["Sieben Jahre stand sie im Garten.", "Ihr Job: voll werden.", "Und wieder leer."], "keywords": ["Sieben", "voll", "leer"], "sfx": [["drip", 0.5], ["drip", 2.2], ["drip", 3.4]], "camera": "Langsame Fahrt von der Seite, Zapfhahn sichtbar", "transition": "harter Schnitt"},
+    {"set": "garden", "shot": "transform", "mood": "build", "lines": ["Bis jemand beschloss:", "Das reicht.", "Ein Bullauge.", "Ein Turm.", "Ein Periskop.", "Und ein Propeller."], "keywords": ["reicht", "Bullauge", "Turm", "Periskop", "Propeller"], "sfx": [], "camera": "Halbkreis um die Tonne, Teile ploppen im Takt an", "transition": "Whoosh"},
+    {"set": "pond", "shot": "dive", "mood": "build", "lines": ["Leinen los!", "Und abwärts."], "keywords": ["los", "abwärts"], "sfx": [["whoosh", 0.1], ["splash", 1.25]], "camera": "Tiefe Kamera am Teichrand", "transition": "Wasserblende"},
+    {"set": "underwater", "shot": "cruise", "mood": "wonder", "lines": ["Unter Wasser läuft alles perfekt.", "Die Fische staunen.", "Der Kapitän auch."], "keywords": ["perfekt", "Fische", "Kapitän"], "sfx": [["bubbles", 0.2], ["sonar", 1.6], ["bubbles", 3.2]], "camera": "Mitfahrt neben dem U-Boot", "transition": "harter Schnitt"},
+    {"set": "underwater", "shot": "leak", "mood": "none", "lines": ["Nur an eines", "hat niemand gedacht.", "Der Zapfhahn."], "keywords": ["eines", "niemand", "Zapfhahn"], "sfx": [["creak", 0.1], ["hit", 2.3], ["spray", 2.6]], "camera": "Langsamer Zoom auf den Zapfhahn", "transition": "harter Schnitt"},
+    {"set": "garden", "shot": "ending", "subtitle_margin": 1500, "mood": "ending", "lines": ["Heute ist sie wieder Regentonne.", "Innen sehr gut gewässert.", "Was würdest du umbauen?"], "keywords": ["wieder", "gewässert", "du"], "sfx": [["thud", 0.15], ["drip", 2.0], ["ding", 4.4]], "camera": "Rückfahrt aus dem Garten", "transition": "Ausblende"}
+  ]
+}
